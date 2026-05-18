@@ -1,4 +1,4 @@
-# Hi, I'm Vlad Pruteanu 👋
+# Hi, I'm Donciu Cristian 👋
 
 I'm a Master's student in Data Mining with an interest in Data Science, Machine Learning, Python, SQL, and Spark.
 
