@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Vlad Pruteanu 👋
 
-<!--
-**cristiandonciu-ds/cristiandonciu-ds** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Master's student in Data Mining with an interest in Data Science, Machine Learning, Python, SQL, and Spark.
 
-Here are some ideas to get you started:
+## 🔧 Technical Skills
+- Python: pandas, NumPy, scikit-learn, matplotlib
+- SQL: joins, aggregations, subqueries, window functions
+- Machine Learning: classification, decision trees, Random Forest
+- Spark / PySpark: DataFrames, Spark SQL
+- Tools: Jupyter Notebook, VS Code, Git, GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📌 Featured Projects
+- Income Classification with Decision Trees
+- Student Performance Analysis with Python and Spark
+- Data Analysis with SQL and Python
+
+## 🎯 Current Goal
+I am looking for opportunities to grow as a Data Scientist and work on real-world data problems.
